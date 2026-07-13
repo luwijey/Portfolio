@@ -1,0 +1,146 @@
+#projects {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 0;
+  margin-bottom: var(--section-margin);
+  text-align: center;
+}
+
+#projects h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2.5rem;
+  color: #fff;
+  margin-bottom: 3rem;
+}
+
+.highlight {
+  color: #f97316;
+}
+
+.projects-scroll {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 1rem 4rem;
+  scrollbar-width: none;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.projects-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.project-card {
+  flex: 0 0 380px;
+  scroll-snap-align: center;
+  background: radial-gradient(circle at 50% 120%, rgba(249, 115, 22, 0.25), transparent 60%),
+    #161f38;
+  border-radius: 24px;
+  padding: 2rem;
+  text-align: left;
+  color: #fff;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.card-index {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.card-tag {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+.project-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.techstack-label {
+  color: #f97316;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.techstack p {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  line-height: 1.5;
+}
+
+.preview {
+  margin-top: 1.5rem;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.preview img {
+  width: 100%;
+  display: block;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #475569;
+  border: none;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #f97316;
+  width: 20px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.projects-scroll {
+  cursor: grab;
+  user-select: none;
+}
+
+.projects-scroll.dragging {
+  cursor: grabbing;
+  scroll-snap-type: none;
+}
+
+@media (max-width: 640px) {
+  #projects h2 {
+    font-size: 1.5rem;
+  }
+
+  .card-index {
+    font-size: 1.5rem;
+  }
+
+  .project-card {
+    flex: 0 0 320px;
+  }
+
+  .project-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+
+}
