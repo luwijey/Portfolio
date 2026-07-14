@@ -14,7 +14,7 @@ function Hero(info) {
             <div className="container hero-wrapper">
                 <motion.div
                     className="hero-greeting-wrapper"
-                    initial={{ opacity: 0, y: 80 }}
+                    initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: false, amount: 0.3 }}
                     transition={{ duration: 1, ease: "easeOut" }}

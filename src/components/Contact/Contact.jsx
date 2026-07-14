@@ -70,7 +70,7 @@ function Contact() {
             </motion.div>
 
             <footer>
-                <p>All Rights Reserved By <span className="highlight">xPanther</span></p>
+                <p>All Rights Reserved By <span className="highlight">Luwi</span></p>
                 <p>© 2026</p>
             </footer>
         </section>
